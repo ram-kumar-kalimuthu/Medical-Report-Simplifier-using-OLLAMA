@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local Data/Temp
+temp_upload.pdf
+simplified_report.pdf
+data/raw_reports/
+data/simplified_reports/
+
+# Environment Variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
